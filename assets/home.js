@@ -19,6 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
   };
   document.querySelector('[data-open-video]')?.addEventListener('click', () => {
     if (!dialog || !video || !source) return;
+    video.controls = window.innerWidth > 600;
     video.muted = true;
     if (!source.src) {
       source.src = source.dataset.src;
