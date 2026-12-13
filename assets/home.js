@@ -1,13 +1,42 @@
 document.addEventListener('DOMContentLoaded', () => {
   const dialog = document.getElementById('home-video');
   const video = dialog?.querySelector('video');
+  const source = video?.querySelector('source');
+  const playButton = dialog?.querySelector('[data-video-play]');
+  const soundButton = dialog?.querySelector('[data-video-sound]');
+  const updateVideoButtons = () => {
+    if (!video) return;
+    if (playButton) {
+      playButton.textContent = video.paused ? '▶' : '❚❚';
+      playButton.setAttribute('aria-label', video.paused ? 'Воспроизвести' : 'Пауза');
+      playButton.setAttribute('aria-pressed', String(!video.paused));
+    }
+    if (soundButton) {
+      soundButton.textContent = video.muted ? 'Звук выкл.' : 'Звук вкл.';
+      soundButton.setAttribute('aria-label', video.muted ? 'Включить звук' : 'Выключить звук');
+      soundButton.setAttribute('aria-pressed', String(!video.muted));
+    }
+  };
   document.querySelector('[data-open-video]')?.addEventListener('click', () => {
-    dialog?.showModal();
-    video?.play().catch(() => {});
+    if (!dialog || !video || !source) return;
+    video.muted = true;
+    if (!source.src) {
+      source.src = source.dataset.src;
+      video.load();
+    }
+    dialog.showModal();
+    updateVideoButtons();
+    video.play().catch(() => updateVideoButtons());
   });
+  playButton?.addEventListener('click', () => {
+    if (video.paused) video.play().catch(() => updateVideoButtons());
+    else video.pause();
+  });
+  soundButton?.addEventListener('click', () => { video.muted = !video.muted; });
+  ['play', 'pause', 'volumechange'].forEach(type => video?.addEventListener(type, updateVideoButtons));
   document.querySelector('[data-close-video]')?.addEventListener('click', () => dialog?.close());
   dialog?.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
-  dialog?.addEventListener('close', () => { if (video) { video.pause(); video.currentTime = 0; } });
+  dialog?.addEventListener('close', () => { if (video) { video.pause(); video.currentTime = 0; video.muted = true; } });
 
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const items = document.querySelectorAll('.reveal-on-scroll');
