@@ -1,9 +1,9 @@
 document.addEventListener('DOMContentLoaded', () => {
-  const links = [...document.querySelectorAll('.concept-gallery .concept-grid a[href]')];
+  const links = [...document.querySelectorAll('.concept-gallery .concept-grid a[href], [data-plan-zoom]')];
   if (!links.length || !('showModal' in HTMLDialogElement.prototype)) return;
   const dialog = document.createElement('dialog');
   dialog.className = 'project-lightbox';
-  dialog.setAttribute('aria-label', 'Просмотр архитектурных ракурсов');
+  dialog.setAttribute('aria-label', 'Просмотр изображений проекта');
   dialog.innerHTML = `<div class="project-lightbox-inner"><button type="button" class="project-lightbox-close" aria-label="Закрыть просмотр">×</button><button type="button" class="project-lightbox-prev" aria-label="Предыдущее изображение">‹</button><figure><img alt="" hidden><figcaption></figcaption></figure><button type="button" class="project-lightbox-next" aria-label="Следующее изображение">›</button><span class="project-lightbox-count"></span></div>`;
   document.body.append(dialog);
   const image = dialog.querySelector('img');
@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
     image.src = link.href;
     image.hidden = false;
     image.alt = link.querySelector('img')?.alt || 'Архитектурная визуализация';
-    caption.textContent = link.closest('figure')?.querySelector('figcaption')?.textContent || '';
+    caption.textContent = link.closest('figure')?.querySelector('figcaption')?.textContent || link.getAttribute('aria-label') || '';
     count.textContent = `${current + 1} / ${links.length}`;
   }
   links.forEach((link, index) => link.addEventListener('click', event => {

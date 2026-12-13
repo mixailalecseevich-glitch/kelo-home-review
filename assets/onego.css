@@ -1,0 +1,31 @@
+.onego-page .detail-hero{min-height:690px;background:#0b1312}
+.onego-page .detail-hero .inner-hero-image{inset:0 0 0 40%;background-image:url('onego36/main.png');background-position:center;background-size:cover;transform:none}
+.onego-page .detail-hero .inner-hero-shade{background:linear-gradient(90deg,#081110 0%,#081110f5 31%,#081110b8 47%,#08111020 72%),linear-gradient(0deg,#0b1312 0%,transparent 28%)}
+.onego-page .detail-hero .inner-hero-content{padding-top:145px;padding-bottom:90px}
+.onego-page .detail-hero .breadcrumbs{margin-bottom:85px}
+.onego-page .detail-hero h1{max-width:580px}
+.onego-page .detail-hero .inner-lead{max-width:520px}
+.onego-page .detail-hero .detail-facts span{min-width:135px}
+.onego-page .detail-hero .inner-hero-disclosure{right:4%;bottom:20px}
+.onego-page .concept-gallery{padding-top:82px;padding-bottom:98px}
+.onego-page .onego-view-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.onego-page .onego-detail-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.onego-page .concept-grid figure{display:flex;flex-direction:column;justify-content:space-between}
+.onego-page .concept-grid a{display:flex;align-items:center;justify-content:center;flex:1;background:#0b1411}
+.onego-page .onego-view-grid a{min-height:195px}
+.onego-page .onego-detail-grid a{min-height:293px}
+.onego-page .concept-grid img{display:block;width:auto;max-width:100%;height:auto;aspect-ratio:auto;object-fit:contain;margin:auto}
+.onego-page .concept-grid a:hover img{transform:scale(1.025)}
+.onego-page .planning-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8%}
+.onego-page .plan-panel{min-height:520px}
+.onego-page .plan-panel a{position:relative;display:block;max-width:100%;border:1px solid #d4af7a70;box-shadow:0 12px 35px #0006}
+.onego-page .plan-panel a::after{content:'↗ Увеличить';position:absolute;right:8px;bottom:8px;padding:6px 9px;background:#0b1411dd;color:#f3dfba;font-size:11px;border-radius:3px}
+.onego-page .plan-panel img{width:auto;max-width:100%;max-height:none;box-shadow:none}
+.onego-rooms{list-style:none;padding:0;margin:0 0 28px;border-top:1px solid #d4af7a5c}
+.onego-rooms li{display:flex;justify-content:space-between;gap:18px;padding:10px 0;border-bottom:1px solid #d4af7a3d;color:#e4e3d7;font-size:15px}
+.onego-rooms b{font-weight:500;color:#e7c18c}
+.onego-page .project-lightbox img[src*='/onego36/plan.png']{width:min(78vw,700px);height:auto}
+.onego-page .project-lightbox img[src*='/onego36/']:not([src*='plan.png']){width:min(60vw,650px);height:auto}
+@media(max-width:760px){.onego-page .detail-hero{min-height:0}.onego-page .detail-hero .inner-hero-image{inset:0 0 auto;height:350px;background-position:center top}.onego-page .detail-hero .inner-hero-shade{background:linear-gradient(0deg,#0b1312 0%,#0b1312 25%,#0b1312d9 49%,#0b131200 78%)}.onego-page .detail-hero .inner-hero-content{padding-top:115px;padding-bottom:72px}.onego-page .detail-hero .breadcrumbs{margin-bottom:225px}.onego-page .detail-hero h1{font-size:clamp(58px,11vw,78px)}.onego-page .detail-hero .inner-hero-disclosure{left:21px;right:21px;bottom:14px;text-align:left}.onego-page .onego-view-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.onego-page .onego-detail-grid{grid-template-columns:1fr}.onego-page .onego-view-grid a{min-height:140px}.onego-page .onego-detail-grid a{min-height:0}.onego-page .detail-section-heading{margin-bottom:55px}.onego-page .planning-grid{grid-template-columns:1fr;align-items:start}.onego-page .plan-panel{min-height:0}}
+@media(max-width:430px){.onego-page .detail-hero .breadcrumbs{margin-bottom:220px}.onego-page .detail-hero .detail-facts span{min-width:0}.onego-page .detail-hero .detail-facts b{font-size:17px}.onego-page .detail-hero .home-actions{flex-direction:column;align-items:stretch}.onego-page .detail-hero .home-button{justify-content:center}.onego-page .concept-gallery{padding-top:58px;padding-bottom:70px}.onego-page .onego-view-grid{gap:8px}.onego-page .onego-detail-grid{gap:12px;margin-top:12px}.onego-page .onego-view-grid a{min-height:118px}.onego-page .concept-grid figcaption{font-size:11px;padding:9px}.onego-page .plan-panel{padding:17px}}
+@media(prefers-reduced-motion:reduce){.onego-page .concept-grid img{transition:none}}
