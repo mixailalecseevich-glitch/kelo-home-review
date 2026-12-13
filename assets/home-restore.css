@@ -1,0 +1,7 @@
+/* Restored homepage visuals from Git c11b1d4. Loaded by index.html only. */
+.home-hero{height:clamp(600px,65svh,700px);min-height:600px;max-height:700px}
+.hero-scene{background-image:url('hero-lake.webp');background-position:center center;background-size:cover}
+.home-hero h1{max-width:900px;font-size:clamp(58px,4.6vw,84px);line-height:.98;letter-spacing:-.048em}
+.home-catalog::before{background-image:url('hero-lake.webp')}
+@media(min-width:1600px){.home-hero{height:clamp(600px,65svh,700px);min-height:600px;max-height:700px}.hero-content-inner{padding-top:clamp(145px,17vh,190px)}.home-hero h1{max-width:900px;font-size:clamp(58px,4.6vw,84px)}}
+@media(max-width:600px){.home-hero{height:auto;min-height:730px;max-height:none}.hero-scene{background-image:url('hero-lake-mobile.webp');background-position:center 28%;background-size:cover;background-repeat:no-repeat;transform:none}.hero-dim{background:linear-gradient(0deg,#0b1312 0%,#081110d9 27%,#07100fb0 53%,#07100f33 84%),linear-gradient(90deg,#07100f6b,transparent)}.home-hero h1{font-size:clamp(43px,11.5vw,60px);line-height:1;letter-spacing:-.045em}}
