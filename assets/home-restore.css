@@ -3,5 +3,14 @@
 .hero-scene{background-image:url('hero-lake.webp');background-position:center center;background-size:cover}
 .home-hero h1{max-width:900px;font-size:clamp(58px,4.6vw,84px);line-height:.98;letter-spacing:-.048em}
 .home-catalog::before{background-image:url('hero-lake.webp')}
+.home-catalog .featured-grid{display:flex;gap:19px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-inline:contain}
+.home-catalog .featured-grid::-webkit-scrollbar{display:none}
+.home-catalog .featured-card{flex:0 0 calc((100% - 38px)/3);scroll-snap-align:start}
+.featured-controls{display:flex;align-items:center;justify-content:flex-end;gap:14px;margin-top:17px;color:#e9d8ba;font-size:12px}
+.featured-controls button{width:38px;height:38px;border:1px solid #d7b6809c;border-radius:5px;background:#17211ec9;color:#f1d7aa;font-size:21px}
+.featured-controls button:hover{background:#b98b57;color:#101816}
+.featured-controls button:disabled{opacity:.35;cursor:default}
+@media(max-width:980px){.home-catalog .featured-card{flex-basis:calc((100% - 19px)/2)}}
 @media(min-width:1600px){.home-hero{height:clamp(600px,65svh,700px);min-height:600px;max-height:700px}.hero-content-inner{padding-top:clamp(145px,17vh,190px)}.home-hero h1{max-width:900px;font-size:clamp(58px,4.6vw,84px)}}
-@media(max-width:600px){.home-hero{height:auto;min-height:730px;max-height:none}.hero-scene{background-image:url('hero-lake-mobile.webp');background-position:center 28%;background-size:cover;background-repeat:no-repeat;transform:none}.hero-dim{background:linear-gradient(0deg,#0b1312 0%,#081110d9 27%,#07100fb0 53%,#07100f33 84%),linear-gradient(90deg,#07100f6b,transparent)}.home-hero h1{font-size:clamp(43px,11.5vw,60px);line-height:1;letter-spacing:-.045em}}
+@media(max-width:600px){.home-hero{height:auto;min-height:730px;max-height:none}.hero-scene{background-image:url('hero-lake-mobile.webp');background-position:center 28%;background-size:cover;background-repeat:no-repeat;transform:none}.hero-dim{background:linear-gradient(0deg,#0b1312 0%,#081110d9 27%,#07100fb0 53%,#07100f33 84%),linear-gradient(90deg,#07100f6b,transparent)}.home-hero h1{font-size:clamp(43px,11.5vw,60px);line-height:1;letter-spacing:-.045em}.home-catalog .featured-card{flex-basis:100%}}
+@media(prefers-reduced-motion:no-preference){.home-catalog .featured-grid{scroll-behavior:smooth}}

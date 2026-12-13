@@ -1,0 +1,19 @@
+/* Latest catalog and project-only styling. */
+.catalog-page .inner-hero-image{background-image:url('hero-lake.webp')}
+@media(max-width:600px){.catalog-page .inner-hero-image{background-image:url('hero-lake-mobile.webp')}}
+.catalog-area-label{align-self:center;margin-left:12px;color:#d9c9ab;font-size:13px}
+.catalog-area{min-height:44px;padding:9px 13px;border:1px solid #dbc49a6e;border-radius:5px;background:#17231f;color:#f1eee4;font:inherit;font-size:13px}
+.catalog-area:focus-visible{outline:3px solid #ffe1a3;outline-offset:3px}
+.catalog-filter-result{margin:-10px 0 22px;color:#cfc8b8;font-size:12px}
+.project-lightbox{border:0;padding:0;max-width:none;max-height:none;width:100vw;height:100vh;background:#0a100f;color:#f4eee1}
+.project-lightbox::backdrop{background:#020504e8}
+.project-lightbox-inner{position:relative;display:grid;grid-template-columns:64px minmax(0,1fr) 64px;align-items:center;width:100%;height:100%;padding:54px 12px 38px}
+.project-lightbox figure{grid-column:2;margin:0;min-width:0;text-align:center}
+.project-lightbox img{display:block;max-width:100%;max-height:calc(100vh - 120px);margin:auto;object-fit:contain}
+.project-lightbox figcaption{margin-top:10px;font-size:13px;color:#d6c9b3}
+.project-lightbox button{border:1px solid #e2bf8966;border-radius:50%;background:#18221ed9;color:#f4eee1;width:46px;height:46px;font-size:32px;line-height:1}
+.project-lightbox-prev{grid-column:1;grid-row:1}
+.project-lightbox-next{grid-column:3;grid-row:1}
+.project-lightbox-close{position:absolute;right:20px;top:16px;z-index:1}
+.project-lightbox-count{position:absolute;left:24px;top:25px;font-size:13px;color:#d6c9b3}
+@media(max-width:700px){.project-lightbox-inner{grid-template-columns:42px minmax(0,1fr) 42px;padding:56px 4px 46px}.project-lightbox button{width:38px;height:38px;font-size:26px}.project-lightbox-close{right:12px;top:10px}.project-lightbox-count{left:16px;top:20px}}
